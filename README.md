@@ -1,3 +1,5 @@
+This project now lives in [signal-to-action-router](https://github.com/rubianaseem/signal-to-action-router/tree/main/04-signal-label-review-eval). This repository is archived and kept for history.
+
 # signal-label-review-eval
 
 **Before a model reads rep notes for you, you need labels the rule author did not write and a test the model can fail. This repo builds both.**
